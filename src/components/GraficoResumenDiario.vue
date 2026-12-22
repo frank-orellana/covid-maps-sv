@@ -8,7 +8,7 @@
 import Vue from 'vue'
 import { Component } from 'vue-property-decorator';
 import { ChartConfiguration, ChartOptions} from 'chart.js'
-import { obtenerJson, sleep } from '../tools/tools';
+import store from '@/tools/store';
 
 //import MyChart, {ChartData, ChartDataSets} from '@/components/MyCharts.vue';
 import MyChart, {ChartData, ChartDataSets} from 'charts.vue2';
@@ -40,11 +40,7 @@ export default class GraficoResumenDiario extends Vue {
   }
 
   async init(){
-    const casosPromedio = await obtenerJson('/promedio_casos_diarios',{method:'get', mode: 'cors'}) as Array<any>;
-    if(casosPromedio == undefined) return;
-
-    const datos = casosPromedio.map(v => v.promedio.toFixed(2)) as Array<number>;
-    console.log(this.dataset[0].data);
+    const datos = (await store.getPromedioCasosDiarios()).map(v => Number(v.toFixed(2)));
     this.dataset = [{
       label: 'Casos promedio por día',
       backgroundColor: '#2c3e50',

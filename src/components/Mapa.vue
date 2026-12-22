@@ -90,6 +90,7 @@
       <option />
       <option v-for="m of Array.from(municipios.values()).sort((a,b) => a.nombre <= b.nombre ? -1:1)" v-bind:key="m.id" :value="m">{{m.nombre}}, {{m.departamento.nombre}}</option>
     </select>
+    <AvisoArchivo />
     <div class="copy">
         Creador: Franklin Orellana, Tritium S.p.A. © 2020 - Fuente de datos: <a class="link" href="https://covid19.gob.sv/">covid19.gob.sv</a>
     </div>
@@ -119,9 +120,13 @@
       </tr>
       <tr>
         <td colspan="6" style="text-size:smedium;text-align:center;">
-          Total de casos LOCALES en todo el país:
-          <b>{{total}}</b>
-          más {{numCasosImportados}} <span title="A partir del 29 de mayo, el gobierno cuenta los casos importados dentro de los municipios, por lo que no se puede distinguir entre locales e importados en el detalle">importados*</span>: {{total + numCasosImportados}}<br/>
+          <template v-if="importadosIncluidos">
+            Total de casos en todo el país: <b>{{total}}</b> <span title="A partir del 29 de mayo de 2020, el gobierno cuenta los casos importados dentro de los municipios, por lo que no se puede distinguir entre locales e importados">(incluye importados*)</span><br/>
+          </template>
+          <template v-else>
+            Total de casos LOCALES en todo el país: <b>{{total}}</b>
+            más {{numCasosImportados}} importados: {{total + numCasosImportados}}<br/>
+          </template>
           {{municipiosConCasos()}} municipios de 262 ({{ Math.round(100 * municipiosConCasos() / 262)}}%) con al menos 1 caso
         </td>
       </tr>
@@ -234,10 +239,13 @@ import { colorearMunicipio, COLOR_DEFAULT, COLOR_RESALTADO, colorProporcional, t
 import { Departamento, Municipio, CasosDiarios } from '../model/geo';
 import svgPanZoom from 'svg-pan-zoom';
 import store from '@/tools/store';
+import AvisoArchivo from './AvisoArchivo.vue';
 
 
 
-@Component
+@Component({
+  components: {AvisoArchivo}
+})
 export default class Mapa extends Vue {
   @Prop() private msg!: string;
   maxVal : number = 0;
@@ -428,6 +436,11 @@ export default class Mapa extends Vue {
     return fecStr.substr(8,2) + "/" + fecStr.substr(5,2) + "/" + fecStr.substr(0,4);
   }
   get maxIdxFechas(){ return this.fechasCasos.length - 1;}
+
+  // Desde esta fecha los casos por municipio ya incluyen los importados
+  get importadosIncluidos(): boolean {
+    return this.fechasCasos[this.fechaSelIdx] >= '2020-05-29';
+  }
 
   get numCasosImportados(){
     if(this.fechaSelIdx >= this.casosImportados.length)
@@ -652,15 +665,12 @@ export default class Mapa extends Vue {
         this.fechasCasos = await store.getFechasCasos();
 
         this.departamentos = await store.getDepartamentos();
-        if(!this.departamentos[0].municipios[0].hasOwnProperty('area')){
-          this.departamentos = await store.getDepartamentos(true);
-        }
         this.municipios = await store.getMunicipios();
         this.init();
 
         this.tooltipMunicipio = new Tooltip('tooltip');
 
-        this.casos_diarios = await store.obtenerCasosDiarios(this.fechasCasos[this.maxIdxFechas],'reload');
+        this.casos_diarios = await store.obtenerCasosDiarios(this.fechasCasos[this.maxIdxFechas]);
         await this.inicializarMaximos();
         this.fechaSelIdx = this.maxIdxFechas;
 

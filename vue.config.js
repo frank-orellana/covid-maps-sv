@@ -1,10 +1,6 @@
 module.exports = {
-  publicPath: process.env.NODE_ENV === 'production'
-    ? '/maps/covid_maps_sv/'
-    : '/',
-  configureWebpack: {
-    devServer: {
-      disableHostCheck: true
-    }
-  },
+  // Rutas relativas: funciona igual en github.io/covid-maps-sv/ y en un dominio propio
+  publicPath: './',
+  // Los procesos hijos no heredan --openssl-legacy-provider (ver scripts en package.json)
+  parallel: false,
 }

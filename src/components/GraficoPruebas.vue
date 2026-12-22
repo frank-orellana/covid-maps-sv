@@ -10,7 +10,7 @@
 <script lang="ts">
 import Vue from 'vue'
 import { Component, Prop, Watch } from 'vue-property-decorator';
-import { obtenerJson, tipo_casos_diarios } from '../tools/tools';
+import { tipo_casos_diarios } from '../tools/tools';
 
 import Chart, {ChartData, ChartDataSets, ChartConfiguration, ChartOptions} from 'charts.vue2';
 import { CasosDiarios } from '../model/geo';

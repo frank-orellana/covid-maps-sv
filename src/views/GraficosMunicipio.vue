@@ -21,7 +21,6 @@ import Footer from '@/components/Footer.vue'
 import GraficoResumenDiario from '@/components/GraficoResumenDiario.vue'
 import GraficoCasosDiarios from '@/components/GraficoCasosDiarios.vue'
 import GraficoCasosDiariosMuni from '@/components/GraficoCasosDiariosMuni.vue'
-import { obtenerJson, sleep } from '../tools/tools';
 import { CasosDiarios, Municipio } from '@/model/geo';
 
 import store from '@/tools/store';
@@ -38,12 +37,11 @@ export default class Graficos extends Vue {
 	
 	async init(){
 		const fechasCasos = await store.getFechasCasos();
-		const casosDiarios = await store.obtenerCasosDiarios(fechasCasos[fechasCasos.length - 1],'reload');
+		const casosDiarios = await store.obtenerCasosDiarios(fechasCasos[fechasCasos.length - 1]);
 		console.log('casosDiarios',casosDiarios);
 		//casosDiarios.sort((a,b) => a.casos > b.casos ? -1 : 1);
 
 		const histCasosMuni =  [];
-		const params = {method:'get', mode: 'cors', cache: 'reload'} as RequestInit;
 		//for(let i = 0; i < 8; i++){
 			histCasosMuni.push(store.getHistCasosDiariosMunicipio(this.idMunicipio));
 		//}
