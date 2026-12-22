@@ -2,6 +2,8 @@
   "name": "covid-maps-sv",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
+  "author": "Franklin Rolando Orellana Pineda",
   "scripts": {
     "serve": "node --openssl-legacy-provider node_modules/@vue/cli-service/bin/vue-cli-service.js serve",
     "build": "node --openssl-legacy-provider node_modules/@vue/cli-service/bin/vue-cli-service.js build",
