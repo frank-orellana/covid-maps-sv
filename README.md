@@ -1,24 +1,31 @@
-# covid-maps
+# covid-maps-sv
 
-## Project setup
-```
-npm install
-```
+Mapa y gráficos de los casos de COVID-19 por municipio en El Salvador, del 1 de abril de 2020 al 11 de enero de 2021.
 
-### Compiles and hot-reloads for development
+Proyecto archivado: es un sitio estático, sin servidor ni base de datos. Todos los datos están en `src/data/covid.json`.
+
+## Desarrollo
+
 ```
+npm ci
 npm run serve
+npm run build    # genera dist/
 ```
 
-### Compiles and minifies for production
-```
-npm run build
-```
+Vue está fijado en 2.6.12 a propósito: con Vue 2.7 el mapa pierde los colores.
 
-### Lints and fixes files
-```
-npm run lint
-```
+`vendor/charts.vue2` es una copia de [charts.vue2](https://github.com/frank-orellana/charts.vue2).
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## Datos
+
+`covid.json` se generó desde el respaldo SQLite original con `scripts/export_data.py`.
+
+- Los casos por municipio provienen de covid19.gob.sv.
+- Las muertes y pruebas nacionales provienen de [Our World in Data](https://github.com/owid/covid-19-data) (CC BY 4.0). Las muertes son semanales.
+- No hay datos del 2020-11-24 ni del 2020-12-28. Los casos nuevos del día siguiente se calculan contra el último día disponible.
+- Cancasque y San José habían perdido su municipio en la base desde el 2020-12-18; el script los recupera.
+- Se usan los 262 municipios anteriores a la reforma de 2024.
+
+## Publicación
+
+Cada push a `master` publica en GitHub Pages (Settings → Pages → Source: **GitHub Actions**).

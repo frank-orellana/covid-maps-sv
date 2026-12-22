@@ -1,21 +1,4 @@
-import config from "./config";
 import Hammer from 'hammerjs';
-
-export async function obtenerJson(url: string, params: RequestInit = { method: "post", mode: "cors" }): Promise<any> {
-	return new Promise((resolve, reject) => {
-		fetch(config.api_url + url, params)
-			.then(resp => {
-				if (resp.status == 200) {
-					resp.json()
-						.then(json => resolve(json))
-						.catch(reason => reject({ error: reason }));
-				} else {
-					return { error: resp.status }
-				}
-			})
-			.catch(reason => reject({ error: reason }))
-	});
-}
 
 export function cleanUpSpecialChars(str: string): string {
 	return str

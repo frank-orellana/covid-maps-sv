@@ -90,6 +90,7 @@
       <option />
       <option v-for="m of Array.from(municipios.values()).sort((a,b) => a.nombre <= b.nombre ? -1:1)" v-bind:key="m.id" :value="m">{{m.nombre}}, {{m.departamento.nombre}}</option>
     </select>
+    <AvisoArchivo />
     <div class="copy">
         Creador: Franklin Orellana, Tritium S.p.A. © 2020 - Fuente de datos: <a class="link" href="https://covid19.gob.sv/">covid19.gob.sv</a>
     </div>
@@ -234,10 +235,13 @@ import { colorearMunicipio, COLOR_DEFAULT, COLOR_RESALTADO, colorProporcional, t
 import { Departamento, Municipio, CasosDiarios } from '../model/geo';
 import svgPanZoom from 'svg-pan-zoom';
 import store from '@/tools/store';
+import AvisoArchivo from './AvisoArchivo.vue';
 
 
 
-@Component
+@Component({
+  components: {AvisoArchivo}
+})
 export default class Mapa extends Vue {
   @Prop() private msg!: string;
   maxVal : number = 0;
@@ -652,15 +656,12 @@ export default class Mapa extends Vue {
         this.fechasCasos = await store.getFechasCasos();
 
         this.departamentos = await store.getDepartamentos();
-        if(!this.departamentos[0].municipios[0].hasOwnProperty('area')){
-          this.departamentos = await store.getDepartamentos(true);
-        }
         this.municipios = await store.getMunicipios();
         this.init();
 
         this.tooltipMunicipio = new Tooltip('tooltip');
 
-        this.casos_diarios = await store.obtenerCasosDiarios(this.fechasCasos[this.maxIdxFechas],'reload');
+        this.casos_diarios = await store.obtenerCasosDiarios(this.fechasCasos[this.maxIdxFechas]);
         await this.inicializarMaximos();
         this.fechaSelIdx = this.maxIdxFechas;
 

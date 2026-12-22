@@ -10,7 +10,7 @@
 <script lang="ts">
 import Vue from 'vue'
 import { Component, Prop, Watch } from 'vue-property-decorator';
-import { obtenerJson, tipo_casos_diarios } from '../tools/tools';
+import { tipo_casos_diarios } from '../tools/tools';
 
 import Chart, {ChartData, ChartDataSets, ChartConfiguration, ChartOptions} from 'charts.vue2';
 import { CasosDiarios } from '../model/geo';
@@ -76,7 +76,7 @@ export default class GraficoCasosDiarios extends Vue {
     ds1.borderWidth = 2;
     ds1.pointRadius = 1;
     
-    let ds2 = new MyDataset('Muertes diarias', muertes.map(x => x.new_deaths), 'darkblue')
+    let ds2 = new MyDataset('Muertes por semana', muertes.map(x => x.new_deaths), 'darkblue')
     ds2.type = 'bar';
     this.dataset = [ds1, ds2];
   }
