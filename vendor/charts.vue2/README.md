@@ -3,7 +3,7 @@
 
 Simple Vue2 wrapper for [Chart.js][chartjs-url]
 
-If you want a wrapper that works with Vue3 go to [Charts.vue](https://github.com/tritiumcl/charts.vue)
+If you want a wrapper that works with Vue3 go to [Charts.vue](https://github.com/frank-orellana/charts.vue)
 
 ## Installation
 ```sh

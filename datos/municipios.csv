@@ -1,0 +1,263 @@
+codigo_municipio,municipio,codigo_departamento,departamento,poblacion,area_km2
+0101,Ahuachapan,01,Ahuachapán,110511,244.84
+0102,Apaneca,01,Ahuachapán,8383,45.13
+0103,Atiquizaya,01,Ahuachapán,33587,66.64
+0104,Concepcion De Ataco,01,Ahuachapán,12786,61.03
+0105,El Refugio,01,Ahuachapán,8171,11.01
+0106,Guaymango,01,Ahuachapán,19037,60.23
+0107,Jujutla,01,Ahuachapán,28599,263.95
+0108,San Francisco Menendez,01,Ahuachapán,42607,226.13
+0109,San Lorenzo,01,Ahuachapán,9194,48.33
+0110,San Pedro Puxtla,01,Ahuachapán,7773,41.12
+0111,Tacuba,01,Ahuachapán,29858,149.98
+0112,Turin,01,Ahuachapán,8997,20.91
+0201,Candelaria De La Frontera,02,Santa Ana,22686,91.13
+0202,Coatepeque,02,Santa Ana,36768,126.85
+0203,Chalchuapa,02,Santa Ana,74038,165.76
+0204,El Congo,02,Santa Ana,24219,91.43
+0205,El Porvenir,02,Santa Ana,8232,52.52
+0206,Masahuat,02,Santa Ana,3393,71.23
+0207,Metapan,02,Santa Ana,59004,668.36
+0208,San Antonio Pajonal,02,Santa Ana,3279,51.92
+0209,San Sebastian Salitrillo,02,Santa Ana,18566,42.32
+0210,Santa Ana,02,Santa Ana,245421,400.05
+0211,Santa Rosa Guachipilin,02,Santa Ana,4930,38.41
+0212,Santiago De La Frontera,02,Santa Ana,5196,44.22
+0213,Texistepeque,02,Santa Ana,17923,178.97
+0301,Acajutla,03,Sonsonate,52359,166.59
+0302,Armenia,03,Sonsonate,34912,65.64
+0303,Caluco,03,Sonsonate,9139,51.43
+0304,Cuisnahuat,03,Sonsonate,12676,73.03
+0305,Santa Isabel Ishuatan,03,Sonsonate,10241,95.25
+0306,Izalco,03,Sonsonate,70959,175.9
+0307,Juayua,03,Sonsonate,24465,103.06
+0308,Nahuizalco,03,Sonsonate,49081,34.32
+0309,Nahulingo,03,Sonsonate,10417,35.42
+0310,Salcoatitan,03,Sonsonate,5484,18.61
+0311,San Antonio Del Monte,03,Sonsonate,26902,25.11
+0312,San Julian,03,Sonsonate,18648,81.64
+0313,Santa Catarina Masahuat,03,Sonsonate,10076,30.92
+0314,Santo Domingo De Guzman,03,Sonsonate,7055,27.92
+0315,Sonsonate,03,Sonsonate,71541,232.53
+0316,Sonzacate,03,Sonsonate,25005,8.4
+0401,Agua Caliente,04,Chalatenango,8261,195.74
+0402,Arcatao,04,Chalatenango,2946,66.85
+0403,Azacualpa,04,Chalatenango,1136,10.01
+0404,Citala,04,Chalatenango,4164,79.36
+0405,Comalapa,04,Chalatenango,2996,28.22
+0406,Concepcion Quezaltepeque,04,Chalatenango,6457,52.54
+0407,Chalatenango,04,Chalatenango,29271,131.8
+0408,Dulce Nombre De Maria,04,Chalatenango,5051,54.04
+0409,El Carrizal,04,Chalatenango,2464,25.32
+0410,El Paraiso,04,Chalatenango,10483,52.14
+0411,La Laguna,04,Chalatenango,3923,25.82
+0412,La Palma,04,Chalatenango,12235,135.6
+0413,La Reina,04,Chalatenango,9525,133.5
+0414,Las Vueltas,04,Chalatenango,940,36.83
+0415,Nombre De Jesus,04,Chalatenango,4484,40.43
+0416,Nueva Concepcion,04,Chalatenango,28625,257.49
+0417,Nueva Trinidad,04,Chalatenango,1673,46.33
+0418,Ojos De Agua,04,Chalatenango,3667,34.12
+0419,Potonico,04,Chalatenango,1586,37.73
+0420,San Antonio De La Cruz,04,Chalatenango,1854,25.05
+0421,San Antonio Los Ranchos,04,Chalatenango,1619,11.21
+0422,San Fernando,04,Chalatenango,2593,44.03
+0423,San Francisco Lempa,04,Chalatenango,862,11.01
+0424,San Francisco Morazan,04,Chalatenango,3919,97.17
+0425,San Ignacio,04,Chalatenango,8611,69.15
+0426,San Isidro Labrador,04,Chalatenango,2592,28.22
+0427,Cancasque,04,Chalatenango,1751,35.42
+0428,Las Flores,04,Chalatenango,1583,26.22
+0429,San Luis Del Carmen,04,Chalatenango,1173,21.31
+0430,San Miguel De Mercedes,04,Chalatenango,2487,19.61
+0431,San Rafael,04,Chalatenango,4264,23.72
+0432,Santa Rita,04,Chalatenango,5985,53.14
+0433,Tejutla,04,Chalatenango,13608,107.48
+0501,Antiguo Cuscatlan,05,La Libertad,33698,19.41
+0502,Ciudad Arce,05,La Libertad,60314,86.76
+0503,Colon,05,La Libertad,96989,84.05
+0504,Comasagua,05,La Libertad,11870,75.05
+0505,Chiltiupan,05,La Libertad,10897,96.66
+0506,Huizucar,05,La Libertad,14465,44.33
+0507,Jayaque,05,La Libertad,11058,47.53
+0508,Jicalapa,05,La Libertad,5116,42.93
+0509,La Libertad,05,La Libertad,35997,162
+0510,Nuevo Cuscatlan,05,La Libertad,6897,51.61
+0511,Santa Tecla,05,La Libertad,121908,112.2
+0512,Quezaltepeque,05,La Libertad,52643,125.38
+0513,Sacacoyo,05,La Libertad,12299,25.22
+0514,San Jose Villanueva,05,La Libertad,13576,32.52
+0515,San Juan Opico,05,La Libertad,74280,218.94
+0516,San Matias,05,La Libertad,7314,52.53
+0517,San Pablo Tacachico,05,La Libertad,20366,129.48
+0518,Tamanique,05,La Libertad,13544,29.72
+0519,Talnique,05,La Libertad,8254,59.04
+0520,Teotepeque,05,La Libertad,12320,109.67
+0521,Tepecoyo,05,La Libertad,14322,61.14
+0522,Zaragoza,05,La Libertad,22525,22.71
+0601,Aguilares,06,San Salvador,21267,33.72
+0602,Apopa,06,San Salvador,131286,51.84
+0603,Ayutuxtepeque,06,San Salvador,34710,8.41
+0604,Cuscatancingo,06,San Salvador,66400,5.4
+0605,El Paisnal,06,San Salvador,14551,125.49
+0606,Guazapa,06,San Salvador,22906,63.65
+0607,Ilopango,06,San Salvador,103862,34.63
+0608,Mejicanos,06,San Salvador,140751,22.12
+0609,Nejapa,06,San Salvador,29458,83.36
+0610,Panchimalco,06,San Salvador,41260,89.97
+0611,Rosario De Mora,06,San Salvador,11377,39.23
+0612,San Marcos,06,San Salvador,63209,14.71
+0613,San Martin,06,San Salvador,72758,55.84
+0614,San Salvador,06,San Salvador,316090,72.25
+0615,Santiago Texacuangos,06,San Salvador,19428,30.52
+0616,Santo Tomas,06,San Salvador,25344,24.32
+0617,Soyapango,06,San Salvador,241403,29.72
+0618,Tonacatepeque,06,San Salvador,90896,67.55
+0619,Ciudad Delgado,06,San Salvador,120200,33.42
+0701,Candelaria,07,Cuscatlán,10090,36.73
+0702,Cojutepeque,07,Cuscatlán,50315,31.43
+0703,El Carmen,07,Cuscatlán,13345,6.1
+0704,El Rosario,07,Cuscatlán,4220,14.21
+0705,Monte San Juan,07,Cuscatlán,10224,26.62
+0706,Oratorio De Concepcion,07,Cuscatlán,3578,24.32
+0707,San Bartolome Perulapia,07,Cuscatlán,8058,12.31
+0708,San Cristobal,07,Cuscatlán,8316,18.22
+0709,San Jose Guayabal,07,Cuscatlán,9300,42.74
+0710,San Pedro Perulapan,07,Cuscatlán,44730,90.48
+0711,San Rafael Cedros,07,Cuscatlán,17069,29.23
+0712,San Ramon,07,Cuscatlán,6292,15.71
+0713,Santa Cruz Analquito,07,Cuscatlán,2585,11.81
+0714,Santa Cruz Michapa,07,Cuscatlán,11790,28.63
+0715,Suchitoto,07,Cuscatlán,24786,329.32
+0716,Tenancingo,07,Cuscatlán,6782,38.33
+0801,Cuyultitan,08,La Paz,5590,8.61
+0802,El Rosario,08,La Paz,16784,10.61
+0803,Jerusalen,08,La Paz,2570,45.64
+0804,Mercedes La Ceiba,08,La Paz,637,6.5
+0805,Olocuilta,08,La Paz,29529,89.68
+0806,Paraiso De Osorio,08,La Paz,2727,7.21
+0807,San Antonio Masahuat,08,La Paz,4258,28.83
+0808,San Emigdio,08,La Paz,2818,9.91
+0809,San Francisco Chinameca,08,La Paz,7387,40.54
+0810,San Juan Nonualco,08,La Paz,17256,59.65
+0811,San Juan Talpa,08,La Paz,7707,40.74
+0812,San Juan Tepezontes,08,La Paz,3630,17.92
+0813,San Luis Talpa,08,La Paz,21675,65.96
+0814,San Miguel Tepezontes,08,La Paz,5084,46.24
+0815,San Pedro Masahuat,08,La Paz,25446,121.39
+0816,San Pedro Nonualco,08,La Paz,9252,27.54
+0817,San Rafael Obrajuelo,08,La Paz,9820,11.01
+0818,Santa Maria Ostuma,08,La Paz,5990,24.12
+0819,Santiago Nonualco,08,La Paz,39887,121.51
+0820,Tapalhuaca,08,La Paz,3809,14.31
+0821,Zacatecoluca,08,La Paz,65826,321.3
+0822,San Luis La Herradura,08,La Paz,20405,104.39
+0901,Cinquera,09,Cabañas,1467,34.51
+0902,Guacotecti,09,Cabañas,5550,21.01
+0903,Ilobasco,09,Cabañas,61510,249.69
+0904,Jutiapa,09,Cabañas,6584,67.12
+0905,San Isidro,09,Cabañas,7796,78.33
+0906,Sensuntepeque,09,Cabañas,40332,306.33
+0907,Tejutepeque,09,Cabañas,7114,50.52
+0908,Victoria,09,Cabañas,12626,146.95
+0909,Dolores,09,Cabañas,6347,149.05
+1001,Apastepeque,10,San Vicente,18342,120.56
+1002,Guadalupe,10,San Vicente,5486,21.51
+1003,San Cayetano Istepeque,10,San Vicente,5103,17.01
+1004,Santa Clara,10,San Vicente,5349,78.14
+1005,Santo Domingo,10,San Vicente,6445,136.37
+1006,San Esteban Catarina,10,San Vicente,5661,18.71
+1007,San Ildefonso,10,San Vicente,7799,61.83
+1008,San Lorenzo,10,San Vicente,6055,124.46
+1009,San Sebastian,10,San Vicente,14411,16.41
+1010,San Vicente,10,San Vicente,53213,267.25
+1011,Tecoluca,10,San Vicente,23893,284.65
+1012,Tepetitan,10,San Vicente,3631,12.81
+1013,Verapaz,10,San Vicente,6257,24.31
+1101,Alegria,11,Usulutan,11712,40.41
+1102,Berlin,11,Usulutan,17787,146.96
+1103,California,11,Usulutan,2628,24.41
+1104,Concepcion Batres,11,Usulutan,12197,119.05
+1105,El Triunfo,11,Usulutan,6924,39.71
+1106,Ereguayquin,11,Usulutan,6119,28.01
+1107,Estanzuelas,11,Usulutan,9015,71.73
+1108,Jiquilisco,11,Usulutan,47784,429.99
+1109,Jucuapa,11,Usulutan,18442,36.11
+1110,Jucuaran,11,Usulutan,13424,239.69
+1111,Mercedes Umaña,11,Usulutan,13092,61.42
+1112,Nueva Granada,11,Usulutan,7451,89.73
+1113,Ozatlan,11,Usulutan,12443,50.22
+1114,Puerto El Triunfo,11,Usulutan,16584,168.68
+1115,San Agustin,11,Usulutan,6518,103.44
+1116,San Buenaventura,11,Usulutan,4726,27.91
+1117,San Dionisio,11,Usulutan,4945,114.95
+1118,Santa Elena,11,Usulutan,17342,54.92
+1119,San Francisco Javier,11,Usulutan,5409,45.32
+1120,Santa Maria,11,Usulutan,10731,11.9
+1121,Santiago De Maria,11,Usulutan,18201,37.71
+1122,Tecapan,11,Usulutan,7697,48.42
+1123,Usulutan,11,Usulutan,73064,139.75
+1201,Carolina,12,San Miguel,8240,52.92
+1202,Ciudad Barrios,12,San Miguel,24817,68.13
+1203,Comacaran,12,San Miguel,3199,34.62
+1204,Chapeltique,12,San Miguel,10728,103.55
+1205,Chinameca,12,San Miguel,22311,77.34
+1206,Chirilagua,12,San Miguel,19984,206.9
+1207,El Transito,12,San Miguel,18363,43.72
+1208,Lolotique,12,San Miguel,14916,94.45
+1209,Moncagua,12,San Miguel,22659,102.95
+1210,Nueva Guadalupe,12,San Miguel,8905,22.81
+1211,Nuevo Eden De San Juan,12,San Miguel,4034,63.13
+1212,Quelepa,12,San Miguel,4049,22.21
+1213,San Antonio,12,San Miguel,5304,16.91
+1214,San Gerardo,12,San Miguel,5986,82.84
+1215,San Jorge,12,San Miguel,9115,37.72
+1216,San Luis De La Reina,12,San Miguel,5637,168.18
+1217,San Miguel,12,San Miguel,218410,593.98
+1218,San Rafael Oriente,12,San Miguel,13290,45.02
+1219,Sesori,12,San Miguel,10705,203.3
+1220,Uluazapa,12,San Miguel,3351,36.42
+1301,Arambala,13,Morazán,1821,114.21
+1302,Cacaopera,13,Morazán,10943,135.73
+1303,Corinto,13,Morazán,15410,94.99
+1304,Chilanga,13,Morazán,9700,34.33
+1305,Delicias De Concepcion,13,Morazán,5076,20.22
+1306,El Divisadero,13,Morazán,7617,61.36
+1307,El Rosario,13,Morazán,1339,19.12
+1308,Gualococti,13,Morazán,3650,18.62
+1309,Guatajiagua,13,Morazán,11721,70.77
+1310,Joateca,13,Morazán,4210,66.27
+1311,Jocoaitique,13,Morazán,2877,51.85
+1312,Jocoro,13,Morazán,10060,63.56
+1313,Lolotiquillo,13,Morazán,4915,22.62
+1314,Meanguera,13,Morazán,7818,47.25
+1315,Oscicala,13,Morazán,8909,47.05
+1316,Perquin,13,Morazán,3158,109.01
+1317,San Carlos,13,Morazán,4172,36.94
+1318,San Fernando,13,Morazán,1708,26.93
+1319,San Francisco Gotera,13,Morazán,21049,59.76
+1320,San Isidro,13,Morazán,2804,11.51
+1321,San Simon,13,Morazán,10102,39.14
+1322,Sensembra,13,Morazán,2940,22.02
+1323,Sociedad,13,Morazán,11406,118.32
+1324,Torola,13,Morazán,3042,58.26
+1325,Yamabal,13,Morazán,4346,84.08
+1326,Yoloaiquin,13,Morazán,3613,13.51
+1401,Anamoros,14,La Unión,14551,108
+1402,Bolivar,14,La Unión,4215,51.59
+1403,Concepcion De Oriente,14,La Unión,8179,68.77
+1404,Conchagua,14,La Unión,37362,200.64
+1405,El Carmen,14,La Unión,12324,105.38
+1406,El Sauce,14,La Unión,6546,146.71
+1407,Intipuca,14,La Unión,7567,94.49
+1408,La Union,14,La Unión,34045,144.43
+1409,Lislique,14,La Unión,13385,98.82
+1410,Meanguera Del Golfo,14,La Unión,2398,25.13
+1411,Nueva Esparta,14,La Unión,9637,86.16
+1412,Pasaquina,14,La Unión,16375,295.23
+1413,Poloros,14,La Unión,9701,126.6
+1414,San Alejo,14,La Unión,17598,251.64
+1415,San Jose,14,La Unión,2971,45.16
+1416,Santa Rosa De Lima,14,La Unión,27693,128.56
+1417,Yayantique,14,La Unión,6871,41.86
+1418,Yucuaiquin,14,La Unión,6799,55.18

@@ -26,6 +26,16 @@ Vue está fijado en 2.6.12 a propósito: con Vue 2.7 el mapa pierde los colores.
 - Cancasque y San José habían perdido su municipio en la base desde el 2020-12-18; el script los recupera.
 - Se usan los 262 municipios anteriores a la reforma de 2024.
 
+## Reutilizar los datos y el mapa
+
+En [`datos/`](datos/) están los casos por municipio en CSV y el mapa en SVG, con su documentación.
+
+## Licencia
+
+- Código: [MIT](LICENSE).
+- Mapa y compilación de casos por municipio (`datos/`, y sus copias en `src/data/covid.json` y `src/components/Mapa.vue`): [CC BY 4.0](datos/LICENSE).
+- Muertes y pruebas en `src/data/covid.json`: Our World in Data, CC BY 4.0.
+
 ## Publicación
 
 Cada push a `master` publica en GitHub Pages (Settings → Pages → Source: **GitHub Actions**).
