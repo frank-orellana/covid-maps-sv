@@ -120,9 +120,13 @@
       </tr>
       <tr>
         <td colspan="6" style="text-size:smedium;text-align:center;">
-          Total de casos LOCALES en todo el país:
-          <b>{{total}}</b>
-          más {{numCasosImportados}} <span title="A partir del 29 de mayo, el gobierno cuenta los casos importados dentro de los municipios, por lo que no se puede distinguir entre locales e importados en el detalle">importados*</span>: {{total + numCasosImportados}}<br/>
+          <template v-if="importadosIncluidos">
+            Total de casos en todo el país: <b>{{total}}</b> <span title="A partir del 29 de mayo de 2020, el gobierno cuenta los casos importados dentro de los municipios, por lo que no se puede distinguir entre locales e importados">(incluye importados*)</span><br/>
+          </template>
+          <template v-else>
+            Total de casos LOCALES en todo el país: <b>{{total}}</b>
+            más {{numCasosImportados}} importados: {{total + numCasosImportados}}<br/>
+          </template>
           {{municipiosConCasos()}} municipios de 262 ({{ Math.round(100 * municipiosConCasos() / 262)}}%) con al menos 1 caso
         </td>
       </tr>
@@ -432,6 +436,11 @@ export default class Mapa extends Vue {
     return fecStr.substr(8,2) + "/" + fecStr.substr(5,2) + "/" + fecStr.substr(0,4);
   }
   get maxIdxFechas(){ return this.fechasCasos.length - 1;}
+
+  // Desde esta fecha los casos por municipio ya incluyen los importados
+  get importadosIncluidos(): boolean {
+    return this.fechasCasos[this.fechaSelIdx] >= '2020-05-29';
+  }
 
   get numCasosImportados(){
     if(this.fechaSelIdx >= this.casosImportados.length)
